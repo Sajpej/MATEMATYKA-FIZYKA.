@@ -9,5 +9,5 @@ document.getElementById("contact-form").addEventListener("submit", function(e) {
     "Przedmiot: " + data.get("subject") + "\n\n" +
     "Wiadomość:\n" + data.get("message")
   );
-  window.location.href = "mailto:staszszymon@gmail.com?subject=" + subject + "&body=" + body;
+  window.location.href = "mailto:kontakt.sx.matematyka.fizyka@gmail.com?subject=" + subject + "&body=" + body;
 });
