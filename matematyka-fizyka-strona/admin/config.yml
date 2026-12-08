@@ -1,0 +1,12 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: homepage
+    label: Strona główna
+    type: file
+    path: index.html
+    fields:
+      - name: title
+        label: Plik strony głównej (edytuj treść w HTML)
+        type: string
